@@ -10,7 +10,9 @@
 
 ## What I do
 
-Fifteen years carrying quota on Data & AI and transformation programs — $2M–$10M for Data & AI pursuits, $10M–$50M for multi-tower transformation — across HCLTech, Fractal, Brillio, Trianz and now Networth Corp. Banking, pharma, manufacturing, telecom, media and healthcare. Distributed selling across North America, the UK and Europe.
+Fifteen years carrying quota on Data & AI and transformation programs — $2M–$10M for Data & AI pursuits, $10M–$50M for multi-tower transformation — across HCLTech, Fractal, Brillio, Trianz and now Networth Corp. Banking, pharma, manufacturing, telecom, media and healthcare.
+
+Distributed selling across North America, the UK and Europe, and into the India-based Global Capability Centres (GCCs) of global enterprises — where a growing share of enterprise Data and AI buying now sits.
 
 The repositories here are built outside client work, on my own time. They exist because a conversation with a Chief Data Officer goes differently when you have shipped the thing you are selling.
 
@@ -49,6 +51,6 @@ Post Graduate Program in Data Science & Business Analytics, McCombs School of Bu
 
 ## Open to the right conversation
 
-Exploring sales and go-to-market opportunities in AI, data and enterprise technology. Remote is a requirement, not a preference — distributed selling across North America, the UK and Europe is how I have worked for most of my career.
+Exploring sales and go-to-market opportunities in AI, data and enterprise technology. Remote is a requirement, not a preference — distributed selling across North America, the UK and Europe, and into India GCCs, is how I have worked for most of my career.
 
 📧 [deepak.singh.m@gmail.com](mailto:deepak.singh.m@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/deepakmanola/)
