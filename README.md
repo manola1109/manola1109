@@ -1,117 +1,54 @@
-<div align="center">
+# Deepak Singh Manola
 
-# 👋 Hi, I'm **Deepak Singh Manola** 🚀
+**Global VP, Data & AI at Networth Corp.** I sell enterprise AI and data programs — and I build the same class of system myself.
 
-### 💼 Aspiring AI/ML Engineer | Generative AI, Agentic AI & AI Agents
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepak-m-ab0a1030/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deepak.singh.m@gmail.com)
-[![GitHub followers](https://img.shields.io/github/followers/manola1109?style=for-the-badge&logo=github)](https://github.com/manola1109)
-[![GitHub Stars](https://img.shields.io/github/stars/manola1109?style=for-the-badge&logo=github)](https://github.com/manola1109?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepak-m-ab0a1030/)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:deepak.singh.m@gmail.com)
+[![Website](https://img.shields.io/badge/Website-0C2429?style=flat-square&logo=github&logoColor=white)](https://manola1109.github.io)
 
 ---
 
-## 🌟 About Me
+## What I do
 
-I am an **aspiring Data Scientist** with deep expertise in **Machine Learning**, **Deep Learning**, **Generative AI**, and **Cloud Computing**. My journey in data science has been shaped by a passion for innovation and a relentless drive to leverage technology to solve complex business problems.
+Fifteen years carrying quota on Data & AI and transformation programs — $2M–$10M for Data & AI pursuits, $10M–$50M for multi-tower transformation — across HCLTech, Fractal, Brillio, Trianz and now Networth Corp. Banking, pharma, manufacturing, telecom, media and healthcare. Distributed selling into North America and the Gulf, run remotely from India.
 
----
+The repositories here are built outside client work, on my own time. They exist because a conversation with a Chief Data Officer goes differently when you have shipped the thing you are selling.
 
-## 🛠️ Technical Skills
+**The problem I work on now:** once agentic AI starts acting inside regulated workflows, an organization has to be able to reconstruct what was decided, on what inputs, and under whose authority — to a standard a regulator will accept. That is a schema decision made at build time, not governance bolted on afterwards.
 
-### Languages & Tools
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+## Selected builds
 
-### Libraries & Frameworks
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+| Repository | What it does | Stack |
+|---|---|---|
+| [End-to-End-Medical-Chatbot](https://github.com/manola1109/End-to-End-Medical-Chatbot) | Medical Q&A over a PDF corpus: ingestion → embeddings → retrieval → served app | LangChain, Pinecone, Flask, Docker, AWS, GitHub Actions |
+| [Pegasus-dialogue-summarization](https://github.com/manola1109/End-to-End-Pegasus-dialogue-summarization-pipeline) | Pegasus fine-tuned on SAMSum, full training and eval pipeline in-repo — **ROUGE-1 51.14%** | Transformers, PyTorch, Hugging Face |
+| [kidney-tumor-classification](https://github.com/manola1109/kidney-tumor-classification) | Medical imaging classifier, versioned and deployed through CI/CD | TensorFlow, DVC, Azure, CI/CD |
+| [rag-research-paper-bot](https://github.com/manola1109/rag-research-paper-bot) | Retrieval-augmented Q&A over research papers, built as a service | RAG, vector search, LLM orchestration |
+| [azure-databricks-agentic-qa](https://github.com/manola1109/azure-databricks-agentic-qa) | Agentic Q&A on Azure Databricks — the pattern enterprises ask about for agents near governed data | Azure Databricks, agents, Python |
+| [BigMart-Sales-Prediction](https://github.com/manola1109/-BigMart-Sales-Prediction-with-Amazon-SageMaker) | Retail forecasting trained and deployed on managed infrastructure | SageMaker, AWS, scikit-learn |
+| [Elephant-Species-Classification](https://github.com/manola1109/Elephant-Species-Classification-using-Deep-Learning-and-Transfer-Learning) | Custom CNN vs MobileNetV2 vs Xception — what transfer learning is worth on a small dataset | TensorFlow, Keras |
+| [MLops-Model-Deployment-level-0](https://github.com/manola1109/MLops-Model-Deployment-level-0) | Human activity recognition used to work through MLOps maturity, training to real-time serving | MLOps, model serving, Python |
 
-### Generative AI & LLMs
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-8A2BE2?style=for-the-badge&logo=llama&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Anthropic Claude](https://img.shields.io/badge/Anthropic%20Claude-181818?style=for-the-badge&logo=anthropic&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF6B6B?style=for-the-badge&logo=ai&logoColor=white)
-![Autogen](https://img.shields.io/badge/Autogen-00C4CC?style=for-the-badge&logo=ai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge&logo=databricks&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-FF6B6B?style=for-the-badge&logo=openai&logoColor=white)
+Around thirty public repositories in total — time-series forecasting, autoencoders, audio classification, computer vision and NLP.
 
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Stack
 
-### Data Engineering & Databases
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+**Languages** Python, SQL, R, Bash
 
----
+**ML & DL** PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face
 
-## 🔬 Areas of Expertise
+**GenAI** LangChain, LlamaIndex, RAG, fine-tuning, prompt engineering, CrewAI, AutoGen
 
-- **Machine Learning & Deep Learning**: Supervised & Unsupervised Learning, Neural Networks, CNN, RNN, LSTM
-- **Generative AI**: Large Language Models (LLMs), RAG, Prompt Engineering, Fine-tuning
-- **Agentic AI**: AI Agents, Multi-Agent Systems, CrewAI, Autogen
-- **Natural Language Processing**: Text Classification, Sentiment Analysis, Named Entity Recognition
-- **Computer Vision**: Image Classification, Object Detection, Image Segmentation
-- **Big Data Analytics**: Apache Spark, Hadoop, Data Warehousing
-- **MLOps**: Model Deployment, CI/CD for ML, Model Monitoring
-- **Cloud Computing**: AWS, Azure, Serverless Architecture
+**Platforms** AWS (SageMaker), Azure (Databricks, ML), Docker, GitHub Actions, DVC
 
----
+**Data** Spark, MongoDB, PostgreSQL, Pinecone
 
-## 📊 GitHub Stats
+## Credentials
 
-<div align="center">
+Post Graduate Program in Data Science & Business Analytics, McCombs School of Business (UT Austin), plus AI/ML certifications.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=manola1109&show_icons=true&theme=radical)
+## Open to the right conversation
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manola1109&layout=compact&theme=radical)
+Exploring sales and go-to-market opportunities in AI, data and enterprise technology. Remote is a requirement, not a preference — distributed selling across North America and the Gulf is how I have worked for most of my career.
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=manola1109&theme=radical)
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-- 🔭 Exploring **Agentic AI** and **Multi-Agent Systems**
-- 🌱 Deepening expertise in **LangChain**, **LlamaIndex**, and **RAG architectures**
-- 👯 Looking to collaborate on **AI/ML projects** and **open-source contributions**
-- 💬 Ask me about **Python**, **Machine Learning**, **Generative AI**, and **Cloud Technologies**
-
----
-
-## 📫 Get in Touch
-
-Feel free to reach out for collaborations, discussions, or opportunities!
-
-📧 **Email**: deepak.singh.m@gmail.com  
-💼 **LinkedIn**: [linkedin.com/in/deepak-m-ab0a1030](https://www.linkedin.com/in/deepak-m-ab0a1030/)  
-🐙 **GitHub**: [github.com/manola1109](https://github.com/manola1109)
-
----
-
-<div align="center">
-
-### ⭐ Don't forget to star my repositories if you find them useful!
-
-![Profile Views](https://komarev.com/ghpvc/?username=manola1109&color=blueviolet&style=for-the-badge)
-
-</div>
+📧 [deepak.singh.m@gmail.com](mailto:deepak.singh.m@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/deepak-m-ab0a1030/)
